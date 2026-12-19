@@ -25,4 +25,11 @@ marketplace.visualstudio.com
 vscode.blob.core.windows.net
 update.code.visualstudio.com
 
-# Project-specific domains below (package registries, APIs the project calls)
+# NuGet (.NET)
+api.nuget.org
+
+# PyPI (Python)
+pypi.org
+files.pythonhosted.org
+
+# Project-specific domains below (private feeds, APIs the project calls)
