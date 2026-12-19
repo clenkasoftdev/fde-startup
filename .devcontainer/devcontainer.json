@@ -1,14 +1,14 @@
-// Dev container with Claude Code and an egress firewall.
-// Based on anthropics/claude-code .devcontainer/devcontainer.json (commit 0ed9469).
+// Dev container: Claude Code + .NET 10 + Python (uv), behind the egress firewall.
+// The phase 3 template with the .NET and Python + uv recipes applied.
 // Intended for rootless Docker in the hardened "dev" WSL distro (phase 2).
 {
-  "name": "${localWorkspaceFolderBasename}",
+  "name": "fde-startup",
   "build": {
     "dockerfile": "Dockerfile",
     "args": {
       "TZ": "Europe/Berlin",
-      // Pin: look up with  docker run --rm node:24-trixie npm view @anthropic-ai/claude-code version
-      "CLAUDE_CODE_VERSION": "2.1.319"
+      "CLAUDE_CODE_VERSION": "2.1.319",
+      "PYTHON_VERSION": "3.13"
     }
   },
 
@@ -42,9 +42,17 @@
 
   "customizations": {
     "vscode": {
-      "extensions": ["anthropic.claude-code"],
+      "extensions": [
+        "anthropic.claude-code",
+        "ms-dotnettools.csharp",
+        "ms-python.python",
+        "ms-toolsai.jupyter"
+      ],
       "settings": {
-        "terminal.integrated.defaultProfile.linux": "bash"
+        "terminal.integrated.defaultProfile.linux": "bash",
+        "dotnetAcquisitionExtension.existingDotnetPath": [
+          { "extensionId": "ms-dotnettools.csharp", "path": "/usr/share/dotnet/dotnet" }
+        ]
       }
     }
   },
