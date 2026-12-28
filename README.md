@@ -1,6 +1,6 @@
 # fde-startup
 
-<!-- One or two sentences on what this project is for. -->
+This is a training course
 
 ## Development environment
 
