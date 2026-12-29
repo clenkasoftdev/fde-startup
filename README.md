@@ -64,4 +64,3 @@ Open a `.ipynb` file → **Select Kernel → Python Environments → .venv**.
 |---|---|
 | `v0.0.0` | Dev container added (initially the base template) |
 | — | Switched to the `dotnet-python` variant: the template lacked the SNI proxy prerequisites, so the firewall failed closed. Jupyter and a uv project added. |
-
