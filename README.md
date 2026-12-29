@@ -70,3 +70,4 @@ See [`CLAUDE.md`](CLAUDE.md) for the full working rules.
 | `v0.0.0` | Dev container added (initially the base template) |
 | — | Switched to the `dotnet-python` variant: the template lacked the SNI proxy prerequisites, so the firewall failed closed. Jupyter and a uv project added. |
 
+| — | Agent working rules added (`CLAUDE.md`, #5); README Git workflow aligned with them: the agent commits unsigned as `clenkasoft-agent` from inside the container, works on task branches with Conventional Commits, and opens PRs that a human merges. |
