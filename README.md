@@ -48,8 +48,13 @@ Open a `.ipynb` file → **Select Kernel → Python Environments → .venv**.
 
 ### Git
 
-- Commit and push **from WSL**, not inside the container. Commits are signed with the SSH key file, which never enters the container.
-- `main` is protected: changes go in through a branch and a pull request. Each milestone is tagged.
+- Commit and push **from inside the container**. Commits are unsigned and authored as `clenkasoft-agent`; don't change the Git identity or signing settings.
+- Never commit to `main`. Start every task with `git switch main && git pull && git switch -c <type>/<topic>`.
+- Commit messages follow [Conventional Commits](https://www.conventionalcommits.org/) (`feat:`, `fix:`, `docs:`, `chore:` …).
+- When the task is done, push the branch and open a pull request against `main`, saying what changed and how it was tested.
+- `main` is protected: a human reviews and merges every pull request. Each milestone is tagged.
+
+See [`CLAUDE.md`](CLAUDE.md) for the full working rules.
 
 ### Updating the dev container
 
