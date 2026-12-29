@@ -52,7 +52,9 @@
         "terminal.integrated.defaultProfile.linux": "bash",
         "dotnetAcquisitionExtension.existingDotnetPath": [
           { "extensionId": "ms-dotnettools.csharp", "path": "/usr/share/dotnet/dotnet" }
-        ]
+        ],
+        "git.terminalAuthentication": false,
+        "github.gitAuthentication": false
       }
     }
   },
